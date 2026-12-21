@@ -1,0 +1,21 @@
+id_location,country,city,latitude,longitude
+LOC_01,Argentina, Buenos Aires,-34.6037,-58.3816
+LOC_02,Bolivia, Sucre,-19.0196,-65.2619
+LOC_03,Brazil, Brasilia,-15.8267,-47.9218
+LOC_04,Chile, Santiago,-33.4378,-70.6504
+LOC_05,Colombia, Bogota,4.711,-74.0721
+LOC_06,Costa Rica, San Jose,9.9281,-84.0907
+LOC_07,Cuba, Havana,23.1136,-82.3666
+LOC_08,Dominican Republic, Santo Domingo,18.4861,-69.9312
+LOC_09,Ecuador, Quito,-0.1807,-78.4678
+LOC_10,El Salvador, San Salvador,13.6929,-89.2182
+LOC_11,Guatemala, Guatemala City,14.6349,-90.5069
+LOC_12,Haiti, Port-au-Prince,18.5944,-72.3074
+LOC_13,Honduras, Tegucigalpa,14.0723,-87.1921
+LOC_14,Mexico, Mexico City,19.4326,-99.1332
+LOC_15,Nicaragua, Managua,12.114,-86.2362
+LOC_16,Panama, Panama City,8.9824,-79.5199
+LOC_17,Paraguay, Asuncion,-25.2637,-57.5759
+LOC_18,Peru, Lima,-12.0464,-77.0428
+LOC_19,Uruguay, Montevideo,-34.9011,-56.1645
+LOC_20,Venezuela, Caracas,10.4806,-66.9036
