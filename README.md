@@ -11,10 +11,54 @@ A partir de los archivos originales, se practicó la limpieza y transformación 
 - Aplicar técnicas básicas de limpieza, agrupamiento y cruce de tablas con `pandas` sobre datos climáticos, geográficos y de calidad del aire.
 - Comunicar los resultados mediante gráficos exportados y realizar un dashboard en Power BI.
 
+## Introducción Teórica
+
+Latinoamérica es una de las regiones más urbanizadas del planeta, donde cerca del 80 % de la población reside en centros urbanos sometidos a una intensa presión por el transporte, la industria y la quema de biomasa. A esta dinámica se suma una marcada vulnerabilidad frente a eventos climáticos extremos —como olas de calor y sequías prolongadas— que alteran el comportamiento de la atmósfera y condicionan directamente la calidad del aire: mientras las altas temperaturas y la falta de lluvias favorecen la acumulación de material particulado (PM₂.₅ y PM₁₀) y gases contaminantes, las precipitaciones y el viento actúan como mecanismos naturales de dispersión.
+
+  Analizar el clima y la contaminación atmosférica de forma conjunta resulta fundamental debido a su impacto directo en la salud pública y la planificación urbana. De acuerdo con la Organización Panamericana de la Salud (OPS/OMS), la mala calidad del aire constituye el principal riesgo ambiental para la población de las Américas, asociándose con enfermedades respiratorias y cardiovasculares graves cuando se superan los umbrales recomendados. En este escenario, el estudio basado en datos históricos permite identificar patrones estacionales, detectar picos críticos y comprender cómo las variables meteorológicas mitigan o agravan la exposición urbana a los contaminantes.
+
+
+En este proyecto se realizará un estudio ambiental y climático a partir de dos datasets que contienen datos de las siguientes ciudades de Latinoamerica:</p>
+
+  1. Argentina - Buenos Aires<br>
+  2. Bolivia - Sucre<br>
+  3. Brazil - Brasilia<br>
+  4. Chile - Santiago<br>
+  5. Colombia - Bogota<br>
+  6. Costa Rica - San Jose<br>
+  7. Cuba - Havana<br>
+  8. Dominican Republic - Santo Domingo<br>
+  9. Ecuador - Quito<br>
+  10. El Salvador - San Salvador<br>
+  11. Guatemala - Guatemala City<br>
+  12. Haiti - Port-au-Prince<br>
+  13. Honduras - Tegucigalpa<br>
+  14. Mexico - Mexico City<br>
+  15. Nicaragua - Managua<br>
+  16. Panama - Panama City<br>
+  17. Paraguay - Asuncion<br>
+  18. Peru - Lima<br>
+  19. Uruguay - Montevideo<br>
+  20. Venezuela - Caracas
+
+A continuación se detalla una breve definición de cada parámetro medido y sus valores normales:
+
+  • <strong>El PM₁₀</strong> (material particulado grueso) es una mezcla de partículas sólidas y gotas líquidas suspendidas en el aire con un diámetro igual o inferior a 10 micrómetros (unas comics cinco a siete veces más delgadas que un cabello humano). Debido a su tamaño microscópico, pueden ser inhaladas y llegar hasta las vías respiratorias superiores y los pulmones, afectando la calidad del aire y la salud. La Organización Mundial de la Salud (OMS) recomienda no superar una media de 45 µg/m³ en 24 horas y 15 µg/m³ como promedio anual.
+
+  • <strong>El PM₂.₅</strong> (material particulado fino) son partículas microscópicas sólidas o líquidas suspendidas en el aire con un diámetro igual o inferior a 2,5 micrómetros —unas 30 veces más delgadas que un cabello humano. A diferencia del PM10, su tamaño diminuto les permite evadir los filtros naturales de las vías respiratorias, penetrar hasta los alvéolos pulmonares e ingresar directamente al torrente sanguíneo, por lo que representan el mayor riesgo para la salud entre los contaminantes atmosféricos. La OMS establece como guía máxima 15 µg/m³ en un promedio de 24 horas y 5 µg/m³ como media anual.
+
+  • <strong>El monóxido de carbono (CO)</strong> es un gas incoloro, inodoro e insípido que se produce por la combustión incompleta de combustibles fósiles y biomasa (motores de vehículos, calefones, estufas, incendios). En el aire ambiente exterior, se considera seguro cuando no supera los 4 mg/m³ (4000 µg/m³ ) en un promedio de 24 horas. A diferencia del material particulado, el CO pasa de los pulmones a la sangre y se une a la hemoglobina, reduciendo la capacidad del organismo para transportar oxígeno a los órganos vitales.
+
+  • <strong>El dióxido de nitrógeno ($NO₂$)</strong> es un gas tóxico e irritante de color marrón rojizo que se forma principalmente por la quema de combustibles fósiles a altas temperaturas. En las ciudades, es uno de los indicadores más directos de la contaminación provocada por el tráfico vehicular. Además de dañar directamente el sistema respiratorio, el $NO₂$ reacciona en la atmósfera con la luz solar para formar ozono troposférico ($O₃$) y lluvia ácida, y contribuye a la creación de partículas finas (PM₂.₅).
+
+  • <strong>El sulfuro de hidrógeno ($H₂S$)</strong>, también conocido como ácido sulfhídrico o "gas de alcantarilla", es un gas incoloro, inflamable y altamente tóxico que se reconoce fácilmente en bajas concentraciones por su característico olor a huevo podrido. A diferencia de los contaminantes urbanos ligados al tránsito (como el $NO₂$ o el $CO$), el $H_2S$ se origina principalmente por la de composición bacteriana de materia orgánica en ausencia de oxígeno y por actividad geotérmica o industrial. Para calidad del aire ambiente, las guías de la OMS establecen un límite de 150 µg/m³ (0,1 ppm) en 24 horas para prevenir daño ocular, y 7 µg/m³ en 30 minutos para evitar molestias por olores.
+  
+  • <strong>El ozono troposférico ($O₃$)</strong> (ozono a nivel del suelo) es un gas contaminante secundario e ingrediente principal del smog fotoquímico. A diferencia del ozono estratosférico que nos protege de los rayos ultravioleta, en la superficie resulta irritante y nocivo para la salud respiratoria y la vegetación. No se emite directamente por los tubos de escape, sino que se forma cuando los óxidos de nitrógeno ($NOₓ$) y los compuestos orgánicos volátiles (COV) reaccionan bajo la radiación solar. Las guías de la OMS establecen como límite máximo 100 µg/m³ en un promedio diario de 8 horas, y 60 µg/m³ como promedio en temporada alta (los seis meses consecutivos de mayor concentración).
+
 ## Dataset utilizado
 - **Fuente:** Latin America Weather and Air Quality Data (Kaggle)
 - **Formato:** `.csv` (2 archivos originales: `LA_daily_climate.csv` y `LA_daily_air_quality.csv`)
-
+- 
 | Archivo | Filas | Columnas |
 | :--- | :---: | :---: |
 | `LA_daily_climate.csv` | 31.440 | 14 |
