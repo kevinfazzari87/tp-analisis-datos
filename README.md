@@ -72,8 +72,8 @@ A continuación se detalla una breve definición de cada parámetro medido y sus
 
 ## Principales hallazgos
 - Entre el `01/01/2020` y el `20/04/2024`, se determinaron qué ciudades registraron la **temperatura máxima** más alta y en qué día se registraron dichas temperaturas.
-- En Buenos Aires, entre el `01/09/2022` y el `31/03/2024`, se determinaron en qué meses del año se registraron los niveles más altos de **PM2.5**.
-- En Buenos Aires, entre el `01/09/2022` y el `31/03/2024`, se determinó cómo cambia el nivel promedio de **PM2.5** y **PM10** en los días con lluvia frente a los días sin lluvia, y se analizó si existe alguna relación entre los datos.
+- En Buenos Aires, entre el `01/09/2022` y el `31/03/2024`, se determinaron en qué meses del año se registraron los niveles más altos de **PM₂.₅**.
+- En Buenos Aires, entre el `01/09/2022` y el `31/03/2024`, se determinó cómo cambia el nivel promedio de **PM₂.₅** y **PM₁₀** en los días con lluvia frente a los días sin lluvia, y se analizó si existe alguna relación entre los datos.
 
 ## Dashboard
 ![Vista previa del dashboard en Power BI](figs/dashboard_preview.png)
