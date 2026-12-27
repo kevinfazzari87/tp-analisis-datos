@@ -145,9 +145,9 @@ Sirven para correlacionar el comportamiento de los contaminantes con las condici
 
 ## 7. Estructura del proyecto
 - `data/` → datasets limpios (`dataframe_1_limpio.csv`, `dataframe_2_limpio.csv`, `tabla_geografica.csv`)
-- `notebooks/` → [`tp_integrador.ipynb`](notebooks/tp_integrador.ipynb)
-- `figs/` → gráficos exportados y captura del tablero (`.png`)
-- `dashboard/` → tablero de Power BI (`.pbix`)
+- `notebooks/` → [`tp_integrador.ipynb`]
+- `figs/` → gráficos exportados (`.png`)
+- `dashboard/` → tablero de Power BI (`.pbix` y `.pdf`)
 
 ## 8. Licencia y autoría
 © 2026 - Proyecto académico realizado por Kevin Fazzari  
