@@ -144,7 +144,7 @@ Sirven para correlacionar el comportamiento de los contaminantes con las condici
 • Velocidad del Viento por Fecha (km/h): Indica la capacidad de dispersión de los contaminantes; días con vientos bajos suelen coincidir con acumulación de poluentes en superficie.
 
 ## 7. Estructura del proyecto
-- `data/` → datasets limpios (`dataframe_1_limpio.csv`, `dataframe_2_limpio.csv`, `tabla_geografica.csv`)
+- `data/` → datasets limpios (`dataframe_1_limpio.csv`, `dataframe_2_limpio.csv`, `tabla_geografica.csv`). Incluye una carpeta con los datos crudos.
 - `notebooks/` → [`tp_integrador.ipynb`]
 - `figs/` → gráficos exportados (`.png`)
 - `dashboard/` → tablero de Power BI (`.pbix` y `.pdf`)
