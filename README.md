@@ -138,7 +138,9 @@ Muestran los valores promedio de los seis contaminantes (μg/m³) para la ciudad
 Sirven para correlacionar el comportamiento de los contaminantes con las condiciones climáticas:
 
 • Temperatura Promedio por Fecha (°C): Muestra la estacionalidad térmica.
+
 • Precipitación Total por Fecha (mm): Permite observar los eventos de lluvia, que actúan como mecanismo de limpieza o "lavado" atmosférico de material particulado y gases.
+
 • Velocidad del Viento por Fecha (km/h): Indica la capacidad de dispersión de los contaminantes; días con vientos bajos suelen coincidir con acumulación de poluentes en superficie.
 
 ## 7. Estructura del proyecto
